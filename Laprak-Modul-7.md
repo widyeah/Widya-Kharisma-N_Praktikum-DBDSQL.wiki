@@ -194,8 +194,3 @@ select * from MAHASISWA
 ![image](https://github.com/widyeah/Widya-Kharisma-N_Praktikum-DBDSQL/assets/128489060/0c0e71f5-03c8-4dc8-aa72-4059d439db40)
 
 
-
- 
-
-
-
